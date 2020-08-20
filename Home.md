@@ -12,5 +12,5 @@ NLP_Minions Server wiki
 
 [라벨링 저장](https://github.com/TEAM-NLP-BACKSTAGE/NLP_Minions_Server/wiki/라벨링-저장)
 
-#Home
+# Home
 [랭킹 조회](https://github.com/TEAM-NLP-BACKSTAGE/NLP_Minions_Server/wiki/랭킹-조회)
