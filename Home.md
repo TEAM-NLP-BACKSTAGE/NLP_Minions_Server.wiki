@@ -11,3 +11,6 @@ NLP_Minions Server wiki
 [라벨링 화면 출력](https://github.com/TEAM-NLP-BACKSTAGE/NLP_Minions_Server/wiki/라벨링-화면-출력)
 
 [라벨링 저장](https://github.com/TEAM-NLP-BACKSTAGE/NLP_Minions_Server/wiki/라벨링-저장)
+
+#Home
+[랭킹 조회](https://github.com/TEAM-NLP-BACKSTAGE/NLP_Minions_Server/wiki/랭킹-조회)
